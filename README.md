@@ -48,6 +48,10 @@ pip install lupa
 python tests/run.py
 ```
 
+## Releasing
+
+See [RELEASING.md](RELEASING.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

@@ -4,4 +4,5 @@ ignore:
   - tests
   - assets
   - README.md
+  - RELEASING.md
   - .gitignore
