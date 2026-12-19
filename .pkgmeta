@@ -2,5 +2,6 @@ package-as: TideCompanion
 
 ignore:
   - tests
+  - assets
   - README.md
   - .gitignore

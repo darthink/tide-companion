@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="160" alt="Tide Companion logo"></p>
+
 # Tide Companion
 
 A fishing companion addon for World of Warcraft: Forever. It tracks what you catch and shows it back to you. It does not play the game for you.
