@@ -1,0 +1,27 @@
+## Interface: 16001
+## Title: Tide Companion
+## Notes: Fishing statistics, species log, zone history and lure reminder.
+## Version: 0.5.0
+## Author: darthink
+## X-License: MIT
+## X-Website: https://github.com/darthink/tide-companion
+## OptionalDeps: Auctionator
+## SavedVariables: TideCompanionDB
+Core\Compat.lua
+Core\Events.lua
+Data\Schema.lua
+Data\Store.lua
+Logic\Fishing.lua
+Logic\Alerts.lua
+Logic\Value.lua
+Logic\Skill.lua
+UI\Theme.lua
+UI\Window.lua
+UI\Overview.lua
+UI\Collection.lua
+UI\Spots.lua
+UI\History.lua
+UI\Settings.lua
+UI\Tracker.lua
+UI\Tooltip.lua
+Main.lua

@@ -1,0 +1,6 @@
+package-as: TideCompanion
+
+ignore:
+  - tests
+  - README.md
+  - .gitignore
